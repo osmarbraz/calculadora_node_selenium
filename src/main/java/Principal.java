@@ -48,7 +48,7 @@ public class Principal {
             System.out.println("FALHOU SOMA");
         }
     }
-    
+
     public static void diferencaTest(WebDriver driver) {
         // (2) Localiza o elemento
         WebElement valorA = driver.findElement(By.name("valorA"));
@@ -128,8 +128,8 @@ public class Principal {
             System.out.println("FALHOU PRODUTO");
         }
     }
-    
-    public static void quocienteTest(WebDriver driver) {        
+
+    public static void quocienteTest(WebDriver driver) {
         // (2) Localiza o elemento
         WebElement valorA = driver.findElement(By.name("valorA"));
         // (3-1) Digite algo para cadastrar
@@ -167,21 +167,21 @@ public class Principal {
         } else {
             System.out.println("FALHOU QUOCIENTE");
         }
-      ;
+        ;
     }
-    
+
     public static void main(String[] args) {
         // Cria uma nova instância do driver do Chrome
         WebDriver driver = new ChromeDriver();
         // (1) Acessar uma página
         driver.get("https://calculadora-reactjs-bootstrap-vercel.vercel.app");
-        
+
         //Testa as operações
         somaTest(driver);
         diferencaTest(driver);
         produtoTest(driver);
         quocienteTest(driver);
-        
+
         //Fecha o navegador
         driver.quit();
     }
